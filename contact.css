@@ -1,0 +1,153 @@
+ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  justify-content: center;
+}
+
+li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 8px 16px;
+  transition: 0.3s;
+}
+
+li a:hover {
+  background-color: #f0f0f0;
+  border-radius: 5px;
+}
+
+
+
+.section1-contact{
+    max-width: 100%;
+    margin: 0 auto;
+}
+.section1-contact-container{
+    width: 80%;
+    height: 600px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    /* border: 1px solid black; */
+}
+.section1-contact-container-left{
+    width: 30%;
+    height: 300px;
+    display: flex;
+    justify-content: flex-start;
+    align-items:flex-start;
+    flex-direction: column;
+    flex-wrap: wrap;
+    /* border: 1px solid rgb(255, 0, 0); */
+}
+.section1-contact-container-right{
+    width: 65%;
+    height: 500px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    /* position: relative; */
+    flex-wrap: wrap;
+    /* border: 1px solid rgb(41, 27, 27); */
+}
+.section1-contact-container-right h2{
+    position: absolute;
+    top: -49px;
+}
+.call-container-about{
+    width: 20%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    /* flex-direction: row; */
+    flex-wrap: wrap;
+}
+.image-call-contanier{
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    position: absolute;
+    left: 0px;
+    top: -4px;
+    
+}
+.image-call-contanier img{
+width: 100%;
+height: 100%;
+}
+.call-container-about h4{
+    position: absolute;
+    left: 60px;
+    height: 40px;
+    width: 100px;
+}
+.section1-contact-container-left p{
+      /* position: absolute; */
+    /* left: 60px; */
+    height: 85px;
+    width: 218px;
+}
+.section1-contact-container-right{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    height: 200px;
+}
+.form-controler{
+    width: 100%;
+    /* width: 600px; */
+    margin: auto;
+    height: 200px;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  #yourname,#youremail,#yourphone,#yourmessage{
+    background-color: rgb(206, 206, 206);
+    border: none;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+  }
+  #form-about-submit-button{
+    background-color: #DB4444;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  #form-about-submit-button:hover{
+    color: #DB4444;
+    background-color: rgb(0, 0, 0);
+  }
+  #yourmessage{
+    width: 88%;
+    height: 100px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .form-row input {
+    /* flex: 1; */
+    padding: 8px;
+    font-size: 16px;
+  }
+
+  
+  

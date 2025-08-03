@@ -1,0 +1,88 @@
+.section1-account{
+    max-width: 100%;
+    margin: 0 auto;
+    gap:50px
+}
+.secttion1-left-part{
+    max-width: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.section1-account-container{
+    width: 80%;
+    margin: 0 auto;
+    height: 600px;
+    margin: 0 auto;
+    display: flex
+;
+    justify-content: flex-start;
+    align-items: flex-end;
+    flex-direction: column;
+    flex-wrap: wrap;
+    /* border: 1px solid black; */
+}
+
+
+
+
+.form-container {
+    background-color: #fff;
+    width: 1000px;
+    margin: 0 auto;
+    margin-top: 20px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-container h2 {
+    text-align: left;
+    margin-bottom: 20px;
+    color: #DB4444;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+  }
+  
+  label {
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  input,
+  textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .form-container button {
+    /* text-align: right; */
+    align-items: end;
+    margin-top: 20px;
+    width: 100px;
+    padding: 10px;
+    background-color: #DB4444;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .form-container button:hover {
+    background-color: #dd7373;
+  }
+ #passwordchanges,#newpassword,#confirmpassword{
+    margin-top:10px ;
+ }
